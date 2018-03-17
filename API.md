@@ -1,1 +1,5 @@
-Welcome to the olap-cube-js wiki!
+Cube.prototype.getFactTable
+Cube.prototype.query
+Cube.prototype.addMember
+Cube.prototype.removeMember
+Cube.prototype.fill
